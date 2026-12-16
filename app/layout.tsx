@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import { SiteHeader, SiteFooter, WhatsAppFloat } from "@/components/site";
+export const metadata: Metadata = { metadataBase: new URL("https://revcraft.online"), title: { default: "RevCraft Hospitality | Your Hospitality Growth Partner", template: "%s | RevCraft Hospitality" }, description: "Hospitality branding, OTA management, revenue strategy and digital marketing for hotels, resorts, villas and homestays in Wayanad, Coorg and Ooty.", openGraph: { type: "website", siteName: "RevCraft Hospitality", title: "RevCraft Hospitality | Your Hospitality Growth Partner", description: "Build a stronger hospitality brand with strategic marketing and revenue management." }, alternates: { canonical: "/" } };
+export default function RootLayout({children}:{children:React.ReactNode}) { return <html lang="en"><body><SiteHeader />{children}<SiteFooter /><WhatsAppFloat /></body></html>; }
