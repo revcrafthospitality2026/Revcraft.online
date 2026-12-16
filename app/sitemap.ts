@@ -1,0 +1,1 @@
+import {pages,services} from './data';export default function sitemap(){return ['',...pages.map(p=>'/'+p),...services.map(s=>'/services/'+s[0])].map(p=>({url:'https://revcraft.online'+p}))}
