@@ -7,7 +7,7 @@ export const services=[
 ['creative-production','AI Video and Creative Production','Showcase your property and guest experiences.','AI-assisted creative production, rooms, food, activities, destinations, reels and short advertisements'],
 ['website-development','Hotel Website Development','Make it easier for guests to discover and enquire.','Responsive websites, SEO, room galleries, content, WhatsApp and performance optimisation'],
 ['reputation','Online Reputation Management','Understand guest feedback and respond professionally.','Google review monitoring, feedback analysis, genuine review responses and guest experience insights'],
-['consulting','Hospitality Consulting','Identify practical commercial improvements.','Digital and OTA audits, competitor analysis, pricing, distribution and growth planning']
+['influencer-marketing','Influencer Marketing','Reach relevant travel audiences.','Creator selection, campaign briefs and performance review'],['trade-shows','Trade Show Visits','Support hospitality trade outreach.','Event planning, property representation and follow-up subject to agreed scope'],['performance-marketing','Performance Marketing','Measure and improve campaign efficiency.','Conversion tracking, campaign testing and reporting'],['resort-videos','Resort Activity Videos','Showcase real guest experiences.','On-property shoots, activities, food and short-form content subject to agreed production scope'],['consulting','Hospitality Consulting','Identify practical commercial improvements.','Digital and OTA audits, competitor analysis, pricing, distribution and growth planning']
 ];
 export const whatsapp='https://wa.me/919591507528';
 export const locations=['Coorg','Wayanad','Ooty'];
